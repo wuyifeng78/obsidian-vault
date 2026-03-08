@@ -116,14 +116,35 @@ crontab -e
 ✅ /root/obsidian-vault/ - Vault 根目录
 ✅ /root/scripts/obsidian-sync.sh - Google Drive 同步脚本
 ✅ /root/scripts/vault-commit.sh - Git 自动提交脚本
-⏳ Cron 定时同步 - 待配置
-⏳ GitHub 远程仓库 - 待配置（方案 2 需要）
+✅ Cron 定时同步 - 每10分钟
+✅ GitHub 远程仓库 - git@github.com:wuyifeng78/obsidian-vault.git
 ```
 
 ---
 
-## 推荐行动
+## iPhone 配置（Working Copy）
 
-1. **选择同步方案**（推荐方案 2）
-2. 如果选方案 2，告诉我你的 GitHub 用户名，我帮你配置
-3. 如果选方案 1，直接购买 Obsidian Sync，不需要额外配置
+### 步骤
+
+1. **安装 Working Copy**（App Store 搜索 "Working Copy"）
+
+2. **克隆仓库**：
+   - 打开 Working Copy
+   - 点击 `+` → Clone Repository
+   - 输入：`git@github.com:wuyifeng78/obsidian-vault.git`
+   - 或使用 HTTPS：`https://github.com/wuyifeng78/obsidian-vault.git`
+   - 授权 GitHub 登录
+
+3. **用 Obsidian 打开**：
+   - 在 Working Copy 中长按仓库
+   - 选择 "Open In..." → Obsidian
+   - 现在可以在 Obsidian 中编辑笔记
+
+4. **同步流程**：
+   - 编辑后 → Working Copy → Commit & Push
+   - VPS 每 10 分钟自动同步
+
+### 快捷方式
+
+在 Obsidian 中可以设置快捷键：
+- 保存后自动触发 Working Copy 同步
